@@ -96,7 +96,7 @@
     "timeDay": 1110,
     "timeWeek": 1139,
     "timeMonth": 1221,
-    "timeYear": 8536,
+    "timeYear": 8551,
     "dailyMinutesDown": {
       "2025-12-19": 4,
       "2026-02-05": 3,
@@ -136,9 +136,8 @@
     "timeDay": 71,
     "timeWeek": 104,
     "timeMonth": 891,
-    "timeYear": 2975,
+    "timeYear": 2980,
     "dailyMinutesDown": {
-      "2025-12-03": 14,
       "2026-01-08": 14,
       "2026-01-09": 14,
       "2026-01-15": 185,
@@ -181,7 +180,7 @@
     "timeDay": 91,
     "timeWeek": 96,
     "timeMonth": 97,
-    "timeYear": 2410,
+    "timeYear": 2409,
     "dailyMinutesDown": {
       "2026-03-16": 232,
       "2026-03-17": 21,
@@ -208,18 +207,20 @@
     "url": "https://cnfstore.com",
     "icon": "https://cnfstore.com/pub/media/favicon/stores/1/favicon.png",
     "slug": "19836-cnf",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 179,
-    "timeDay": 165,
+    "timeDay": 200,
     "timeWeek": 306,
     "timeMonth": 768,
     "timeYear": 177,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-03": 1
+    }
   },
   {
     "name": "#67394 Yeva",
@@ -238,7 +239,6 @@
     "timeMonth": 338,
     "timeYear": 435,
     "dailyMinutesDown": {
-      "2025-12-03": 5,
       "2025-12-05": 25,
       "2025-12-12": 10,
       "2026-01-04": 5,
