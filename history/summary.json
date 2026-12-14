@@ -85,17 +85,17 @@
     "url": "https://jade-jakarta.com",
     "icon": "https://jade-jakarta.com/pub/media/favicon/stores/1/favicon-jade.png",
     "slug": "71530-jade",
-    "status": "down",
+    "status": "degraded",
     "uptime": "99.78%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.85%",
-    "time": 8113,
-    "timeDay": 1231,
-    "timeWeek": 1175,
-    "timeMonth": 1228,
-    "timeYear": 8572,
+    "time": 8179,
+    "timeDay": 22761,
+    "timeWeek": 6565,
+    "timeMonth": 2663,
+    "timeYear": 8634,
     "dailyMinutesDown": {
       "2025-12-19": 4,
       "2026-02-05": 3,
@@ -118,7 +118,7 @@
       "2026-08-14": 16,
       "2026-09-08": 160,
       "2026-09-21": 18,
-      "2026-12-14": 0
+      "2026-12-14": 6
     }
   },
   {
