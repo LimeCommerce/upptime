@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 314,
     "timeDay": 317,
-    "timeWeek": 294,
+    "timeWeek": 299,
     "timeMonth": 248,
     "timeYear": 292,
     "dailyMinutesDown": {}
@@ -30,9 +30,9 @@
     "uptimeYear": "99.33%",
     "time": 1703,
     "timeDay": 71,
-    "timeWeek": 119,
+    "timeWeek": 121,
     "timeMonth": 141,
-    "timeYear": 1665,
+    "timeYear": 1664,
     "dailyMinutesDown": {
       "2026-01-08": 7,
       "2026-01-09": 10,
@@ -72,7 +72,7 @@
     "uptimeYear": "100.00%",
     "time": 372,
     "timeDay": 128,
-    "timeWeek": 102,
+    "timeWeek": 106,
     "timeMonth": 92,
     "timeYear": 116,
     "dailyMinutesDown": {
@@ -93,9 +93,9 @@
     "uptimeYear": "99.85%",
     "time": 8085,
     "timeDay": 1307,
-    "timeWeek": 1223,
+    "timeWeek": 1208,
     "timeMonth": 2943,
-    "timeYear": 8672,
+    "timeYear": 8687,
     "dailyMinutesDown": {
       "2026-02-05": 3,
       "2026-04-09": 11,
@@ -133,9 +133,9 @@
     "uptimeYear": "99.89%",
     "time": 2886,
     "timeDay": 179,
-    "timeWeek": 131,
+    "timeWeek": 130,
     "timeMonth": 125,
-    "timeYear": 2914,
+    "timeYear": 2917,
     "dailyMinutesDown": {
       "2026-01-08": 14,
       "2026-01-09": 14,
@@ -179,7 +179,7 @@
     "timeDay": 119,
     "timeWeek": 98,
     "timeMonth": 89,
-    "timeYear": 2291,
+    "timeYear": 2289,
     "dailyMinutesDown": {
       "2026-03-16": 232,
       "2026-03-17": 21,
@@ -206,18 +206,20 @@
     "url": "https://cnfstore.com",
     "icon": "https://cnfstore.com/pub/media/favicon/stores/1/favicon.png",
     "slug": "19836-cnf",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 365,
-    "timeDay": 91,
-    "timeWeek": 230,
-    "timeMonth": 3257,
-    "timeYear": 430,
-    "dailyMinutesDown": {}
+    "time": 432,
+    "timeDay": 16705,
+    "timeWeek": 4383,
+    "timeMonth": 4048,
+    "timeYear": 519,
+    "dailyMinutesDown": {
+      "2026-12-23": 0
+    }
   },
   {
     "name": "#67394 Yeva",
@@ -232,7 +234,7 @@
     "uptimeYear": "99.90%",
     "time": 448,
     "timeDay": 389,
-    "timeWeek": 276,
+    "timeWeek": 272,
     "timeMonth": 270,
     "timeYear": 427,
     "dailyMinutesDown": {
