@@ -1,7 +1,7 @@
 url: https://cnfstore.com
-status: up
-code: 403
-responseTime: 96
-lastUpdated: 2026-12-27T02:13:08.225Z
+status: degraded
+code: 200
+responseTime: 30657
+lastUpdated: 2026-12-27T19:21:18.641Z
 startTime: 2025-06-11T02:37:20.911Z
 generator: Upptime <https://github.com/upptime/upptime>
