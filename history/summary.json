@@ -206,18 +206,20 @@
     "url": "https://cnfstore.com",
     "icon": "https://cnfstore.com/pub/media/favicon/stores/1/favicon.png",
     "slug": "19836-cnf",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 496,
-    "timeDay": 10771,
-    "timeWeek": 6030,
-    "timeMonth": 4006,
-    "timeYear": 601,
-    "dailyMinutesDown": {}
+    "time": 560,
+    "timeDay": 17281,
+    "timeWeek": 8595,
+    "timeMonth": 4787,
+    "timeYear": 697,
+    "dailyMinutesDown": {
+      "2026-12-28": 0
+    }
   },
   {
     "name": "#67394 Yeva",
