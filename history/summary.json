@@ -32,7 +32,7 @@
     "timeDay": 284,
     "timeWeek": 181,
     "timeMonth": 154,
-    "timeYear": 1649,
+    "timeYear": 1650,
     "dailyMinutesDown": {
       "2026-01-08": 7,
       "2026-01-09": 10,
@@ -95,7 +95,7 @@
     "timeDay": 1412,
     "timeWeek": 1196,
     "timeMonth": 2940,
-    "timeYear": 8681,
+    "timeYear": 8696,
     "dailyMinutesDown": {
       "2026-02-05": 3,
       "2026-04-09": 11,
@@ -135,7 +135,7 @@
     "timeDay": 113,
     "timeWeek": 131,
     "timeMonth": 126,
-    "timeYear": 2897,
+    "timeYear": 2900,
     "dailyMinutesDown": {
       "2026-01-08": 14,
       "2026-01-09": 14,
@@ -179,7 +179,7 @@
     "timeDay": 129,
     "timeWeek": 101,
     "timeMonth": 92,
-    "timeYear": 2263,
+    "timeYear": 2262,
     "dailyMinutesDown": {
       "2026-03-16": 232,
       "2026-03-17": 21,
@@ -206,19 +206,19 @@
     "url": "https://cnfstore.com",
     "icon": "https://cnfstore.com/pub/media/favicon/stores/1/favicon.png",
     "slug": "19836-cnf",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 624,
-    "timeDay": 14520,
+    "time": 625,
+    "timeDay": 13895,
     "timeWeek": 9044,
     "timeMonth": 5190,
-    "timeYear": 778,
+    "timeYear": 780,
     "dailyMinutesDown": {
-      "2026-12-28": 3
+      "2026-12-29": 0
     }
   },
   {
