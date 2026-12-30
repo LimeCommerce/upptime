@@ -206,19 +206,19 @@
     "url": "https://cnfstore.com",
     "icon": "https://cnfstore.com/pub/media/favicon/stores/1/favicon.png",
     "slug": "19836-cnf",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 744,
-    "timeDay": 18060,
-    "timeWeek": 11443,
-    "timeMonth": 6221,
-    "timeYear": 929,
+    "timeDay": 12062,
+    "timeWeek": 10811,
+    "timeMonth": 6093,
+    "timeYear": 926,
     "dailyMinutesDown": {
-      "2026-12-30": 0
+      "2026-12-30": 3
     }
   },
   {
